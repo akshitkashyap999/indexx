@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #000;
+        }
+        .navbar{
+            width: 100%;
+            height: 50px;
+            display: flex;
+        }
+        .search-input{
+            height: 30px;
+            margin-left: 100px;
+            margin-top: 8px;
+            border-radius: 50px;
+            border-style: none;
+        }
+        .search-btn{
+            margin-left: 2px;
+            border-radius: 20px;
+            border-style: none;
+            cursor: pointer;
+        }
+        .nav1{
+            width: 20%;
+            height: 50px;
+            background-color: #070606;
+        }
+        .nav2{
+            width: 80%;
+            height: 50px;
+            list-style: none;
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .nav2 li{
+            color: white;
+            padding: 70px;
+        }
+        .tablebox{
+            height: 200px;
+            width: 100%;
+            background-color: #000500;
+            display: flex;
+            justify-content: center;
+        }
+        .tbbox{
+            width: 100%;
+            font-size: 20px;
+        }
+        .tbbox th{
+            border:solid #552b2b;
+            color: #fff;
+        }
+        .tbbox tr td{
+            border: 1px solid #874545;
+            text-align: center;
+            color: #fff;
+
+        }
+        .alice{
+            opacity: 0.5;
+        }
+        .music{
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+    <div class="navbar">
+        <div class="nav1">
+            <input type="text" placeholder="Search here" class="search-input">
+            <button class="search-btn">&#128269;</button>
+        </div>
+        <div class="nav2">
+            <a href=""><li>HOME</li></a>
+            <a href=""><li>ABOUT</li></a>
+            <a href=""><li>PRODUCTS</li></a>
+            <a href=""><li>CATEGORY</li></a>
+            <a href=""><li>CONTACT</li></a>
+        </div>
+    </div>
+    <div class="tablebox">
+        <table class="tbbox">
+        <tr>
+            <th>NAME</th>
+            <th>ROLL NO</th>
+            <th>CLASS</th>
+        </tr>
+        <tr>
+            <td>AKSHIT</td>
+            <td>22011103001</td>
+            <td>B.TECH</td>
+        </tr>
+        <tr>
+            <td>x</td>
+            <td>x</td>
+            <td>x</td>
+        </tr><tr>
+            <td>x</td>
+            <td>x</td>
+            <td>x</td>
+        </tr><tr>
+            <td>x</td>
+            <td>x</td>
+            <td>x</td>
+        </tr>
+        </table>
+    </div>
+    <div class="imagebox">
+        <img class="alice" src="./Alice-in-Borderlands-27ad01d.jpg" width="100%" alt="">
+    </div>
+    <div class="music">
+    <audio controls>
+        <source src="./alice_in_borderlands.mp3" type="audio/mpeg">
+    </audio>
+    </div>
+    <video width="100%" muted autoplay loop>
+        <source src="./Intro (Netflix' series) (2020).mp4" type="video/mp4">
+    </video>
+</body>
+</html>
